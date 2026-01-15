@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신문사설 데이터베이스</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@100;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>신문사설 데이터베이스</h1>
+            <div class="main-search-container">
+                <input type="text" id="main-search" placeholder="제목, 저자 또는 내용 검색..." autocomplete="off">
+            </div>
+        </header>
+
+        <main>
+            <section class="grid-search-section">
+                <div class="search-grid">
+                    <div class="search-box">
+                        <label for="search-background">배경</label>
+                        <input type="text" id="search-background" placeholder="배경 키워드..." autocomplete="off">
+                    </div>
+                    <div class="search-box">
+                        <label for="search-evidence">근거</label>
+                        <input type="text" id="search-evidence" placeholder="근거 키워드..." autocomplete="off">
+                    </div>
+                    <div class="search-box">
+                        <label for="search-argument">주장</label>
+                        <input type="text" id="search-argument" placeholder="주장 키워드..." autocomplete="off">
+                    </div>
+                    <div class="search-box">
+                        <label for="search-fact">사실</label>
+                        <input type="text" id="search-fact" placeholder="사실 키워드..." autocomplete="off">
+                    </div>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div id="results-count" class="results-count">결과를 불러오는 중...</div>
+                <div id="results-list" class="results-list">
+                    <!-- Results will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 신문사설 데이터베이스 관리 시스템</p>
+        </footer>
+    </div>
+
+    <!-- Modal for details -->
+    <div id="editorial-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
